@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src * data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'" />
+    <title>History</title>
+    <link rel="stylesheet" href="shared.css" />
+  </head>
+  <body>
+    <header class="page-header">
+      <h1>History</h1>
+      <label class="page-search">
+        <span id="search-icon"></span>
+        <span class="sr-only">Search history</span>
+        <input id="search" type="search" placeholder="Search history" autocomplete="off" />
+      </label>
+    </header>
+    <div class="page-layout">
+      <nav class="side-nav" id="nav" aria-label="Browser pages"></nav>
+      <main class="content">
+        <div class="select-bar" id="select-bar" hidden>
+          <button class="icon-btn" id="sel-clear" type="button" aria-label="Clear selection"></button>
+          <span id="sel-count" class="grow" style="flex:1"></span>
+          <button class="btn small" id="sel-delete" type="button">Delete</button>
+        </div>
+        <div class="toolbar-bar">
+          <span class="spacer"></span>
+          <a class="btn small" href="browser://settings/?section=clear">Delete browsing data</a>
+        </div>
+        <div id="list"></div>
+        <div style="text-align:center;margin-top:16px"><button class="btn" id="more" type="button" hidden>Show more</button></div>
+      </main>
+    </div>
+    <script src="icons.js"></script>
+    <script src="page.js"></script>
+    <script src="history.js"></script>
+  </body>
+</html>

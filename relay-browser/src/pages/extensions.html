@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src * data: blob: chrome-extension:; style-src 'self' 'unsafe-inline'; script-src 'self'" />
+    <title>Extensions</title>
+    <link rel="stylesheet" href="shared.css" />
+  </head>
+  <body>
+    <header class="page-header">
+      <h1>Extensions</h1>
+      <label class="page-search">
+        <span id="search-icon"></span>
+        <span class="sr-only">Search extensions</span>
+        <input id="search" type="search" placeholder="Search extensions" autocomplete="off" />
+      </label>
+    </header>
+    <div class="page-layout">
+      <nav class="side-nav" id="nav" aria-label="Browser pages"></nav>
+      <main class="content" style="max-width:960px">
+        <div class="toolbar-bar">
+          <button class="btn small" id="unpacked" type="button">Load unpacked</button>
+          <form id="by-id" style="display:flex;gap:8px;align-items:center">
+            <label for="ext-id" class="sr-only">Web Store link or extension ID</label>
+            <input id="ext-id" type="text" placeholder="Web Store link or extension ID" style="width:280px" />
+            <button class="btn small" type="submit">Install</button>
+          </form>
+          <span class="spacer"></span>
+          <a class="btn small primary" id="store" href="https://chromewebstore.google.com/">Chrome Web Store</a>
+        </div>
+        <p class="muted" style="margin:0 0 16px;font-size:13px">Open the Chrome Web Store and click <strong>Add to Chrome</strong> on any extension to install it here.</p>
+        <div id="list" class="ext-grid"></div>
+      </main>
+    </div>
+    <script src="icons.js"></script>
+    <script src="page.js"></script>
+    <script src="extensions.js"></script>
+  </body>
+</html>

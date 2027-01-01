@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src * data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'" />
+    <title>About Relay</title>
+    <link rel="stylesheet" href="shared.css" />
+  </head>
+  <body>
+    <header class="page-header">
+      <h1>About Relay</h1>
+    </header>
+    <div class="page-layout">
+      <nav class="side-nav" id="nav" aria-label="Browser pages"></nav>
+      <main class="content" style="max-width:880px">
+        <section class="card">
+          <div class="row">
+            <div class="grow">
+              <div class="label" style="font-size:18px">Relay Browser</div>
+              <div class="sub" id="version"></div>
+            </div>
+          </div>
+          <dl class="kv" id="info"></dl>
+        </section>
+        <h2 class="section-title">Task manager</h2>
+        <section class="card" style="overflow-x:auto">
+          <table class="tm">
+            <thead>
+              <tr><th scope="col">Task</th><th scope="col" class="num">Memory</th><th scope="col" class="num">CPU</th><th scope="col" class="num">Process ID</th><th scope="col"><span class="sr-only">Actions</span></th></tr>
+            </thead>
+            <tbody id="tm"></tbody>
+          </table>
+        </section>
+      </main>
+    </div>
+    <script src="icons.js"></script>
+    <script src="page.js"></script>
+    <script src="about.js"></script>
+  </body>
+</html>

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src * data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'" />
+    <title>Bookmarks</title>
+    <link rel="stylesheet" href="shared.css" />
+  </head>
+  <body>
+    <header class="page-header">
+      <h1>Bookmarks</h1>
+      <label class="page-search">
+        <span id="search-icon"></span>
+        <span class="sr-only">Search bookmarks</span>
+        <input id="search" type="search" placeholder="Search bookmarks" autocomplete="off" />
+      </label>
+      <button class="icon-btn" id="org" type="button" aria-label="Organize" aria-haspopup="menu"></button>
+    </header>
+    <div class="page-layout">
+      <nav class="side-nav bm-tree" id="tree" aria-label="Bookmark folders"></nav>
+      <main class="content">
+        <div class="crumbs" id="crumbs"></div>
+        <div id="list"></div>
+      </main>
+    </div>
+    <dialog id="dlg" aria-labelledby="dlg-title"></dialog>
+    <script src="icons.js"></script>
+    <script src="page.js"></script>
+    <script src="bookmarks.js"></script>
+  </body>
+</html>

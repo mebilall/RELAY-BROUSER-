@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src * data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'" />
+    <title>New Tab</title>
+    <link rel="stylesheet" href="shared.css" />
+    <link rel="stylesheet" href="newtab.css" />
+  </head>
+  <body>
+    <main id="ntp">
+      <h1 class="sr-only">Apps</h1>
+      <div id="banner" hidden></div>
+      <section id="grid" aria-label="Your apps"></section>
+    </main>
+
+    <div id="popover" class="popover" hidden role="dialog"></div>
+
+    <dialog id="app-dialog" aria-labelledby="app-dialog-title"></dialog>
+
+    <footer id="ntp-foot">
+      <button id="customize" class="btn small" type="button"></button>
+    </footer>
+
+    <script src="icons.js"></script>
+    <script src="page.js"></script>
+    <script src="newtab.js"></script>
+  </body>
+</html>

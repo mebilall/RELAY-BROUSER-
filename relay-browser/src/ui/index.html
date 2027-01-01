@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src * data: blob: crx:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'none'" />
+    <title>Relay Browser</title>
+    <link rel="stylesheet" href="ui.css" />
+  </head>
+  <body>
+    <div id="chrome-top">
+      <header id="tabstrip" aria-label="Tabs">
+        <button id="tab-search-btn" class="strip-btn" title="Search tabs (Ctrl+Shift+A)" aria-label="Search tabs"></button>
+        <div id="incognito-badge" hidden title="Incognito"></div>
+        <div id="tabs-scroller">
+          <div id="tabs" role="tablist"></div>
+        </div>
+        <button id="new-tab-btn" class="strip-btn" title="New tab (Ctrl+T)" aria-label="New tab"></button>
+        <div class="strip-drag" aria-hidden="true"></div>
+        <div id="window-controls-space" aria-hidden="true"></div>
+      </header>
+
+      <nav id="toolbar" aria-label="Navigation">
+        <button id="back-btn" class="tb-btn" title="Click to go back, hold or right-click to see history" aria-label="Back"></button>
+        <button id="forward-btn" class="tb-btn" title="Click to go forward, hold or right-click to see history" aria-label="Forward"></button>
+        <button id="reload-btn" class="tb-btn" title="Reload this page (Ctrl+R)" aria-label="Reload"></button>
+        <button id="home-btn" class="tb-btn" title="Open the home page" aria-label="Home" hidden></button>
+
+        <div id="omnibox" role="combobox" aria-expanded="false" aria-haspopup="listbox">
+          <button id="site-info" title="View site information" aria-label="View site information"></button>
+          <input
+            id="omnibox-input"
+            type="text"
+            spellcheck="false"
+            autocomplete="off"
+            autocapitalize="off"
+            aria-label="Address and search bar"
+            aria-autocomplete="both"
+          />
+          <button id="zoom-indicator" class="omni-btn" hidden aria-label="Zoom"></button>
+          <div id="account-pill" hidden>
+            <button id="account-label" title="Account for this app — click to choose"></button>
+            <button id="account-switch" title="Limit reached? Switch to next account (Alt+Shift+S)" aria-label="Switch to next account"></button>
+          </div>
+          <button id="star-btn" class="omni-btn" title="Bookmark this tab (Ctrl+D)" aria-label="Bookmark this tab"></button>
+        </div>
+
+        <div id="actions">
+          <browser-action-list id="browser-actions" alignment="bottom left"></browser-action-list>
+          <button id="extensions-btn" class="tb-btn" title="Extensions" aria-label="Extensions"></button>
+          <div class="tb-sep" aria-hidden="true"></div>
+          <button id="downloads-btn" class="tb-btn" title="Downloads" aria-label="Downloads" hidden><span id="downloads-ring"></span></button>
+          <button id="menu-btn" class="tb-btn" title="Customize and control Relay Browser" aria-label="Menu"></button>
+        </div>
+      </nav>
+
+      <div id="bookmarks-bar" role="toolbar" aria-label="Bookmarks"></div>
+    </div>
+
+    <main id="content-fallback" aria-live="polite">
+      <section id="sad-tab" hidden>
+        <div id="sad-icon"></div>
+        <h1>Aw, Snap!</h1>
+        <p>Something went wrong while displaying this webpage.</p>
+        <button id="sad-reload">Reload</button>
+      </section>
+    </main>
+
+    <script src="../pages/icons.js"></script>
+    <script src="ui.js"></script>
+  </body>
+</html>

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src * data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'" />
+    <title>Downloads</title>
+    <link rel="stylesheet" href="shared.css" />
+  </head>
+  <body>
+    <header class="page-header">
+      <h1>Downloads</h1>
+      <label class="page-search">
+        <span id="search-icon"></span>
+        <span class="sr-only">Search downloads</span>
+        <input id="search" type="search" placeholder="Search downloads" autocomplete="off" />
+      </label>
+    </header>
+    <div class="page-layout">
+      <nav class="side-nav" id="nav" aria-label="Browser pages"></nav>
+      <main class="content">
+        <div class="toolbar-bar">
+          <span class="spacer"></span>
+          <button class="btn small" id="open-folder" type="button">Open downloads folder</button>
+          <button class="btn small" id="clear" type="button">Clear all</button>
+        </div>
+        <div id="list"></div>
+      </main>
+    </div>
+    <script src="icons.js"></script>
+    <script src="page.js"></script>
+    <script src="downloads.js"></script>
+  </body>
+</html>
